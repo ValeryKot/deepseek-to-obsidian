@@ -1,0 +1,112 @@
+[
+  {
+    "id": "6c3162b1-999a-4218-a28e-40e0d90e626f",
+    "title": "Greeting and Help Offer",
+    "inserted_at": "2025-06-02T03:30:55.850000+08:00",
+    "updated_at": "2025-06-02T04:04:39.899000+08:00",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": ["1"],
+        "message": null
+      },
+      "1": {
+        "id": "1",
+        "parent": "root",
+        "children": ["2"],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:30:57.222000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "Hello!"
+            }
+          ]
+        }
+      },
+      "2": {
+        "id": "2",
+        "parent": "1",
+        "children": ["3"],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:30:57.222000+08:00",
+          "fragments": [
+            {
+              "type": "RESPONSE",
+              "content": "Hello! 😊 How can I help you today?"
+            }
+          ]
+        }
+      },
+      "3": {
+        "id": "3",
+        "parent": "2",
+        "children": ["4"],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:39:03.140000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "How can I overcome imposter syndrome?"
+            }
+          ]
+        }
+      },
+      "4": {
+        "id": "4",
+        "parent": "3",
+        "children": ["5"],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:39:03.140000+08:00",
+          "fragments": [
+            {
+              "type": "RESPONSE",
+              "content": "Imposter syndrome is a condition where a person feels that their successes are undeserved and that they are a 'fraud' who will eventually be exposed. It's a common problem, especially among perfectionists and highly educated individuals.\n\n### **How to reduce its impact?**\n\n#### **1. Acknowledge that it's normal**\nAlmost 70% of people have experienced this at least once. Even famous actors, scientists, and top executives have admitted to it.\n\n#### **2. Separate facts from emotions**\nMake a list of your achievements, skills, and positive feedback. When the 'imposter' voice says: *'You don't deserve this'*, rely on real evidence."
+            }
+          ]
+        }
+      },
+      "5": {
+        "id": "5",
+        "parent": "4",
+        "children": ["6"],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:45:27.153000+08:00",
+          "fragments": [
+            {
+              "type": "REQUEST",
+              "content": "I'm almost 48 years old and at every workplace..."
+            }
+          ]
+        }
+      },
+      "6": {
+        "id": "6",
+        "parent": "5",
+        "children": [],
+        "message": {
+          "files": [],
+          "model": "deepseek-chat",
+          "inserted_at": "2025-06-02T03:45:27.153000+08:00",
+          "fragments": [
+            {
+              "type": "RESPONSE",
+              "content": "Your situation is very familiar — it's a classic cycle where **imposter syndrome**, **self-sabotage tendency**, and possibly **unconscious fear of getting stuck** in a routine combine. Let's figure out how to break this cycle."
+            }
+          ]
+        }
+      }
+    }
+  }
+]

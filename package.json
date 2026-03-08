@@ -1,0 +1,25 @@
+{
+  "name": "deepseek-to-obsidian",
+  "version": "1.0.0",
+  "description": "DeepSeek chat to Markdown converter for Obsidian",
+  "main": "converter.js",
+  "bin": {
+    "deepseek-to-obsidian": "./converter.js"
+  },
+  "scripts": {
+    "convert": "node converter.js"
+  },
+  "keywords": [
+    "deepseek",
+    "obsidian",
+    "markdown",
+    "converter",
+    "chat",
+    "export"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
